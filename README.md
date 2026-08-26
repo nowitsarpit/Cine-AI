@@ -1,3 +1,7 @@
+Test CineAI - Here is the direct downloadable APK link:
+
+https://expo.dev/artifacts/eas/IQstVmwR6Xm71OOQ03fKOj3fwlgMjbokw4eKkRge7aA.apk
+(You can click the link above or copy-paste it directly into your mobile browser to download and install the app.)
 # 🎬 Cine AI — Premium Cinematic AI Assistant & Personal Movie Critic
 
 [![React Native](https://img.shields.io/badge/React_Native-0.81-blue.svg?logo=react&logoColor=white)](https://reactnative.dev/)
